@@ -1,0 +1,77 @@
+/*
+ * Class: CMSC203
+ * Instructor: Dr. Grinberg
+ * Description: This class represents a ticketing office. It implements the Building interface.
+ * Due: 08/03/2026
+ * Platform/compiler: Eclipse
+ * I pledge that I have completed the programming
+ * assignment independently. I have not copied the code
+ * from a student or any source. I have not given my code
+ * to any student.
+ * Print your Name here: Shujaat Azim
+ */
+
+public class TicketingOffice implements Building {
+	//instance variables
+    private String color;
+    private double length;
+    private double width;
+    private String buildingType;
+    private String imagePath;
+    
+
+    //constructor
+    public TicketingOffice(String color, double length, double width, String imagePath) {
+        this.color = color;
+        this.length = length;
+        this.width = width;
+        this.buildingType = "Ticketing Office";
+        this.imagePath = imagePath;
+    }
+
+    @Override
+    public void setSize(double length, double width) {
+        this.length = length;
+        this.width = width;
+    }
+
+    @Override
+    public double getLength() {
+        return length;
+    }
+
+    @Override
+    public double getWidth() {
+        return width;
+    }
+
+    @Override
+    public void setColor(String color) {
+        this.color = color;
+    }
+
+    @Override
+    public String getColor() {
+        return color;
+    }
+
+    @Override
+    public void setBuildingType(String type) {
+        buildingType = type;
+    }
+
+    @Override
+    public String getBuildingType() {
+        return buildingType;
+    }
+
+    @Override
+    public String getImagePath() {
+        return imagePath;
+    }
+
+    @Override
+    public String toString() {
+        return String.format("TicketingOffice [Color: %s, Length: %.2f, Width: %.2f]", color, length, width);
+    }
+}
